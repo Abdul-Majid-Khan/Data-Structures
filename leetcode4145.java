@@ -1,3 +1,5 @@
+
+impport java.util.*;
 class Solution {
     public int countSubarrays(int[] nums) {
         int n=nums.length,ans=0;
